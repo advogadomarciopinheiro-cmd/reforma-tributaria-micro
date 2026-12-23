@@ -32,3 +32,4 @@
 {"quando": "19/12/2026 23:52 (horário de Brasília, UTC-3)", "status": "publicada", "codigo": "7500-1/00", "titulo": "Veterinária (CNAE 7500-1/00)", "href": "cnae/7500-1-00-veterinaria/", "analise_especifica": true, "restantes": 33}
 {"quando": "20/12/2026 23:45 (horário de Brasília, UTC-3)", "status": "publicada", "codigo": "9609-2/08", "titulo": "Banho e tosa (CNAE 9609-2/08)", "href": "cnae/9609-2-08-banho-e-tosa/", "analise_especifica": false, "restantes": 32}
 {"quando": "21/12/2026 23:51 (horário de Brasília, UTC-3)", "status": "publicada", "codigo": "4789-0/04", "titulo": "Pet shop (CNAE 4789-0/04)", "href": "cnae/4789-0-04-pet-shop/", "analise_especifica": false, "restantes": 31}
+{"quando": "22/12/2026 23:45 (horário de Brasília, UTC-3)", "status": "publicada", "codigo": "5510-8/01", "titulo": "Hotel e pousada (CNAE 5510-8/01)", "href": "cnae/5510-8-01-hotel-e-pousada/", "analise_especifica": true, "restantes": 30}
